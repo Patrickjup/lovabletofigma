@@ -1,0 +1,24 @@
+{
+  "name": "lovabletofigma",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "http://local_proxy@127.0.0.1:35829/git/Patrickjup/lovabletofigma"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fastify/cors": "^11.2.0",
+    "@supabase/supabase-js": "^2.99.2",
+    "fastify": "^5.8.2",
+    "node-fetch": "^3.3.2",
+    "playwright": "^1.58.2"
+  }
+}
